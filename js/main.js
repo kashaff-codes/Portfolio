@@ -1,7 +1,7 @@
-import { water } from './water.js?v=20';
-import { lens } from './lens.js?v=20';
-import { sea as life } from './sea.js?v=20';
-import { school } from './school.js?v=20';
+import { water } from './water.js?v=22';
+import { lens } from './lens.js?v=22';
+import { sea as life } from './sea.js?v=22';
+import { school } from './school.js?v=22';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const coarse = matchMedia('(pointer: coarse)').matches;
@@ -110,7 +110,7 @@ function choreograph() {
     // the giant line slides sideways with the scroll
     if (marquee) { const r = marquee.getBoundingClientRect(); marquee.style.transform = `translate3d(${(-(vh - r.top) * .55).toFixed(1)}px, 0, 0)`; }
     // project stack: each card shrinks and dims as the next one slides over it
-    stack.forEach((card, i) => {
+    if (innerWidth >= 820) stack.forEach((card, i) => {
       const next = stack[i + 1];
       if (!next) { card.style.transform = ''; card.style.filter = ''; return; }
       const c = card.getBoundingClientRect(), nx = next.getBoundingClientRect();

@@ -6,7 +6,7 @@ export function sea(canvas, { reduce }) {
   const size = () => { W = canvas.width = innerWidth; H = canvas.height = innerHeight; ctx.imageSmoothingEnabled = false; };
   size(); addEventListener('resize', size);
   const rand = (a, b) => a + Math.random() * (b - a);
-  const many = innerWidth < 820 ? .5 : 1;
+  const many = innerWidth < 820 ? .3 : 1;
   const specks = Array.from({ length: Math.round(70 * many) }, () => ({ x: rand(0, W), y: rand(0, H), r: rand(.6, 1.8), s: rand(.05, .25), ph: rand(0, 6), a: rand(.15, .45) }));
   const bubbles = Array.from({ length: Math.round(24 * many) }, () => newBubble(true));
   const sparkles = Array.from({ length: Math.round(12 * many) }, () => ({ x: rand(0, W), y: rand(0, H), ph: rand(0, 6), c: ['#F08FA8', '#8FD9CF', '#D4FF24', '#E7B0DE'][Math.floor(rand(0, 4))] }));
