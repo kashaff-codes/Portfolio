@@ -139,28 +139,30 @@
         </article>
 
         <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/conformance.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/conformance.jpg" width="1600" height="1000" loading="lazy" alt="The Supabase Lite conformance report: 15 silent wrong-data findings, 12 wrong shape, 10 wrong error format, 7 loud bugs, 4 clearly unsupported, 33 passing"></a></div>
+          <div class="shot" data-m="wipe"><a class="zoom" href="img/conformance.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/conformance.jpg" width="1600" height="1000" loading="lazy" alt="The Supabase Lite conformance report for @supabase/lite 0.11.0: 67 of 83 cases passing, 8 silent wrong-data findings, 1 wrong shape, 6 wrong error format, 1 loud bug, from 9 distinct root causes"></a></div>
           <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 02</span><span class="q-meta">Open source · Oct 2026</span></div>
+            <div class="q-top"><span class="q-idx">Quest 02</span><span class="q-meta">Open source · Oct–Dec 2026</span></div>
             <h3>Supabase Lite Conformance Kit</h3>
-            <p class="outcome">Traced 48 failures to 22 root causes and fixed two upstream: passing cases 33 → 36, silent wrong data 15 → 12.</p>
+            <p class="outcome">Found 7 causes of silently wrong data and 2 CLI bugs in Supabase's official Lite (@supabase/lite 0.11.0), each with a repro. Before that, fixed two bugs upstream in the prototype: passing cases 33 → 36.</p>
             <div class="facts">
-              <span><b>Problem:</b> Supabase Lite (SQLite) only works if apps written for Supabase (Postgres) behave the same on it. Its own tests check SQLite against itself, so they can't catch "Postgres would have returned something different."</span>
-              <span><b>What I built:</b> A kit that sends the same 81 supabase-js calls to both, diffs the answers and ranks every difference, silent wrong data first, with each cause traced to the line of PostgREST (Haskell) or GoTrue (Go) source that defines the correct behaviour.</span>
+              <span><b>Problem:</b> Supabase Lite runs Supabase apps on SQLite, so it only works if they behave the same as on Supabase (Postgres). Its own suite checks each request against an expected answer; it doesn't see what real app data, like mixed time zones, accented names or bad input, does differently.</span>
+              <span><b>What I built:</b> A kit that sends the same 83 supabase-js calls to real Supabase and to Lite, diffs the answers and ranks every difference, silent wrong data first. Each cause is traced to the PostgREST (Haskell) or GoTrue (Go) source that defines the correct behaviour, and to Lite's own docs. It also checks the Lite CLI with the same migration and seed.</span>
             </div>
             <div class="tags"><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Go · Haskell (source)</span><span class="tag">GitHub Actions</span></div>
             <div class="links">
               <a href="https://kashaff-codes.github.io/supalite-conformance/" target="_blank" rel="noopener">Live report ↗</a>
               <a href="https://www.loom.com/share/0997a4b3062d48a1b7e1e290dffcd052" target="_blank" rel="noopener">Loom walkthrough ↗</a>
               <a href="https://github.com/kashaff-codes/supalite-conformance" target="_blank" rel="noopener">Repo ↗</a>
-              <a href="https://github.com/olirice/supabase-lite/pull/1" target="_blank" rel="noopener">Upstream PR ↗</a>
+              <a href="https://github.com/kashaff-codes/supalite-conformance/blob/main/docs/lite-findings.md" target="_blank" rel="noopener">Findings ↗</a>
+              <a href="https://github.com/olirice/supabase-lite/pull/1" target="_blank" rel="noopener">Prototype PR ↗</a>
             </div>
             <details class="case">
               <summary>Case study · 1 min read</summary>
               <div class="case-body">
                 <div><h4>Decisions</h4><ul>
                   <li>Black-box only: the kit talks HTTP through supabase-js, so any Supabase-compatible server can be tested by changing a URL.</li>
-                  <li>One seed file generates the data for both databases, and CI fails if the generated files are stale.</li>
+                  <li>One migration and one seed file for both sides: Lite loads the same Postgres migration as Supabase, and CI fails if the generated files are stale.</li>
+                  <li>When Supabase shipped its official Lite, I switched the target to it and kept the prototype run reproducible.</li>
                   <li>No LLMs and no randomness in verdicts. Every version is pinned, so anyone can reproduce a run.</li>
                   <li>Severity ranks silent wrong data first and declared gaps last, because the silent ones are what hurt users.</li>
                   <li>Failures are grouped by root cause, so the report shows how many distinct problems exist, not just how many cases failed.</li>
@@ -171,7 +173,7 @@
                   <li>Differences don't fail the build, because they're the output. A <code>--fail-on S1</code> flag lets a project gate on them.</li>
                 </ul></div>
                 <div><h4>What I'd do differently</h4><ul>
-                  <li>Turn the upgrade checks into a real export-to-Postgres migration. Today each value is written to both sides and compared, which isn't the same as migrating.</li>
+                  <li>Test <code>lite upgrade</code> end to end: move a Lite project to Supabase and compare the answers before and after. Today each value is written to both sides and compared, which isn't the same as migrating.</li>
                 </ul></div>
               </div>
             </details>
