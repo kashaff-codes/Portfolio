@@ -112,7 +112,7 @@
             <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Claude</span><span class="tag">Google + Slack APIs</span></div>
             <div class="links">
               <a href="https://www.loom.com/share/6bd1cf3edd624f7abde12051eb732f79" target="_blank" rel="noopener">Loom demo ↗</a>
-              <a href="https://github.com/kashaff-codes/occuris-echo" target="_blank" rel="noopener">Repo ↗</a>
+              <a href="https://github.com/occurisai/occuris-echo" target="_blank" rel="noopener">Repo ↗</a>
             </div>
             <details class="case">
               <summary>Case study · 1 min read</summary>
@@ -143,7 +143,7 @@
           <div class="quest-body">
             <div class="q-top"><span class="q-idx">Quest 02</span><span class="q-meta">Open source · Oct–Dec 2026</span></div>
             <h3>Supabase Lite Conformance Kit</h3>
-            <p class="outcome">Found that after <code>lite upgrade</code> to Supabase, no user can sign in and the first inserts fail, in Supabase's official Lite (@supabase/lite 0.11.0). Also 7 causes of silently wrong data and 2 CLI bugs, each with a repro. Before that, fixed two bugs upstream in the prototype: passing cases 33 → 36.</p>
+            <p class="outcome">Found that after <code>lite upgrade</code> to Supabase, no user can sign in and the first inserts fail, in Supabase's official Lite (@supabase/lite 0.11.0). Also 7 causes of silently wrong data and 2 CLI bugs, each with a repro. Before that, sent the prototype a pull request that fixes two bugs: passing cases 33 → 36.</p>
             <div class="facts">
               <span><b>Problem:</b> Supabase Lite runs Supabase apps on SQLite, so it only works if they behave the same as on Supabase (Postgres). Its own suite checks each request against an expected answer; it doesn't see what real app data, like mixed time zones, accented names or bad input, does differently.</span>
               <span><b>What I built:</b> A kit that sends the same 83 supabase-js calls to real Supabase and to Lite, diffs the answers and ranks every difference, silent wrong data first. Each cause is traced to the PostgREST (Haskell) or GoTrue (Go) source that defines the correct behaviour, and to Lite's own docs. It also tests the upgrade path end to end: a Lite project is moved to Supabase with <code>lite upgrade</code>, then every row, sign-in, RLS rule and all 83 calls are checked again. The same calls also run on Lite's PGlite and Postgres backends.</span>
@@ -182,36 +182,37 @@
         </article>
 
         <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/om-toolload.jpg" aria-label="Open full-size chart"><img data-m="settle" src="img/om-toolload.jpg" width="1600" height="1000" loading="lazy" alt="Chart of accuracy against input tokens: Observational Memory scores 45% at about 2,200 tokens, OM with pinned values 76% at about 2,300, full context 61% at about 7,900, each with 95% confidence intervals"></a></div>
+          <div class="shot" data-m="wipe"><a class="zoom" href="img/om-toolload.jpg" aria-label="Open full-size chart"><img data-m="settle" src="img/om-toolload.jpg" width="1600" height="1000" loading="lazy" alt="First study, on synthetic threads. Chart of accuracy against input tokens: Observational Memory scores 45% at about 2,200 tokens, OM with pinned values 76% at about 2,300, full context 61% at about 7,900, each with 95% confidence intervals"></a></div>
           <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 03</span><span class="q-meta">Agent memory benchmark · Oct 2026</span></div>
+            <div class="q-top"><span class="q-idx">Quest 03</span><span class="q-meta">Agent memory benchmark · Oct–Dec 2026</span></div>
             <h3>om-toolload</h3>
-            <p class="outcome">Pinning tool values took Mastra's Observational Memory from 17 to 29 of 38 correct (p = 0.008), at under a third of full context's tokens.</p>
+            <p class="outcome">On recorded support conversations, Mastra's Observational Memory answered 16 of 38 questions at its default settings. With my add-on it answered 32 (exploratory run). In the first study, on synthetic threads: 17 → 29 of 38 (p = 0.008).</p>
             <div class="facts">
               <span><b>Problem:</b> Mastra reports 94.87% for Observational Memory on LongMemEval, a benchmark with no tool outputs. Support agents live on order IDs, tracking numbers and amounts from tool calls, and nobody had measured whether OM keeps them.</span>
-              <span><b>What I built:</b> A pre-registered benchmark: 40 known-answer support threads, six memory setups, two scorers, an audit of the scorers themselves, and two fixes using OM's own config hooks.</span>
+              <span><b>What I built:</b> Three pre-registered studies of 40 known-answer cases each, an audit of the scorers themselves, and the fix as an npm package. Another developer has since run the benchmark and posted their own results.</span>
             </div>
             <div class="tags"><span class="tag">TypeScript</span><span class="tag">Mastra</span><span class="tag">Ollama</span><span class="tag">McNemar · bootstrap CIs</span></div>
             <div class="links">
               <a href="https://youtu.be/xpHd0-6P4N8" target="_blank" rel="noopener">Demo video ↗</a>
               <a href="https://github.com/kashaff-codes/om-toolload" target="_blank" rel="noopener">Repo ↗</a>
-              <a href="https://github.com/kashaff-codes/om-toolload/blob/main/PREREGISTRATION.md" target="_blank" rel="noopener">Pre-registration ↗</a>
+              <a href="https://www.npmjs.com/package/mastra-pinned-values" target="_blank" rel="noopener">npm package ↗</a>
+              <a href="https://github.com/mastra-ai/mastra/issues/28890" target="_blank" rel="noopener">Mastra issue ↗</a>
             </div>
             <details class="case">
               <summary>Case study · 1 min read</summary>
               <div class="case-body">
                 <div><h4>Decisions</h4><ul>
-                  <li>Committed the pre-registration before any main-run result existed, including the cut lines and which scorer would be primary.</li>
+                  <li>Committed the <a href="https://github.com/kashaff-codes/om-toolload/blob/main/PREREGISTRATION.md" target="_blank" rel="noopener">pre-registration</a> before any main-run result existed, including the cut lines and which scorer would be primary.</li>
                   <li>Audited the LLM judge on 40 planted answers first. It passed 0 of 10 near-misses, so by the pre-registered rule it became the primary scorer.</li>
                   <li>Every setup reads byte-identical seeded threads, so differences in answers come from memory alone.</li>
                   <li>Each wrong answer is traced: was the value dropped by the Observer, or kept and missed by the agent? Those need different fixes.</li>
                 </ul></div>
                 <div><h4>Trade-offs</h4><ul>
-                  <li>40 cases on a local 8B model: intervals of about ±10–15 points. It's a probe, not a verdict on OM.</li>
-                  <li>Thresholds were scaled down so observation and reflection fire on short threads; OM's defaults never trigger at this length.</li>
+                  <li>The recorded-conversation study is one run on one small model, and I added the 32 of 38 setup after seeing the main results. That's why it's marked exploratory.</li>
+                  <li>My own long synthetic threads didn't show the loss at default settings. Only the recorded conversations did, so synthetic tests alone would have missed it.</li>
                 </ul></div>
                 <div><h4>What I'd do differently</h4><ul>
-                  <li>Longer threads and three runs. With a hosted Observer, reflection fired in only 1 of 38 threads, so the results say little about reflection, and one run gives no run-to-run spread.</li>
+                  <li>Test coding and research sessions, not only customer support, and repeat the recorded-conversation study on more models.</li>
                 </ul></div>
               </div>
             </details>
@@ -219,35 +220,35 @@
         </article>
 
         <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/ai-eval.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/ai-eval.jpg" width="1600" height="1000" loading="lazy" alt="The supabase-ai-eval dashboard: 86% pass rate on the latest run, 0.62 average retrieval relevance, and per-query results"></a></div>
+          <div class="shot" data-m="wipe"><a class="zoom" href="img/ai-eval.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/ai-eval.jpg" width="1600" height="1000" loading="lazy" alt="The supabase-ai-eval site: how often Claude answers Supabase questions fully right with no tools, with docs search and with skills"></a></div>
           <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 04</span><span class="q-meta">Eval-first RAG agent</span></div>
+            <div class="q-top"><span class="q-idx">Quest 04</span><span class="q-meta">Agent benchmark + RAG agent · 2026</span></div>
             <h3>supabase-ai-eval</h3>
-            <p class="outcome">Caught an index silently wrecking recall: one wrong result at 0.18 similarity became five, led by the right one at 0.69.</p>
+            <p class="outcome">Measured what Supabase's docs search adds to Claude: Haiku 5.5 went from 75% to 94% fully right. Sonnet 5.6 gained 2 points, which could be chance.</p>
             <div class="facts">
-              <span><b>Problem:</b> A RAG agent's answers look fine until you measure them. I wanted every run scored, stored and visible.</span>
-              <span><b>What I built:</b> A RAG agent over the Supabase docs with hybrid vector and keyword search, served to other agents as MCP tools. An LLM judge scores every query, and a live dashboard reads the results from Postgres.</span>
+              <span><b>Problem:</b> Tools for AI agents often ship on a hunch. I wanted to know whether docs search and skills really beat no tools at all, by how much, and at what cost.</span>
+              <span><b>What I built:</b> A benchmark of 52 questions, up to four setups, three Claude models and five runs each: 2,080 graded answers with cost and spread. Checks on GitHub fail if quality drops. It sits beside a RAG agent with a live dashboard, and a docs search served as an MCP server on Supabase Edge Functions.</span>
             </div>
-            <div class="tags"><span class="tag">Python</span><span class="tag">pgvector</span><span class="tag">FastMCP</span><span class="tag">Claude</span></div>
+            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">pgvector</span><span class="tag">Edge Functions</span></div>
             <div class="links">
-              <a href="https://supabase-ai-eval.vercel.app" target="_blank" rel="noopener">Live dashboard ↗</a>
+              <a href="https://supabase-ai-eval.vercel.app" target="_blank" rel="noopener">Live results ↗</a>
               <a href="https://github.com/kashaff-codes/supabase-ai-eval" target="_blank" rel="noopener">Repo ↗</a>
             </div>
             <details class="case">
               <summary>Case study · 1 min read</summary>
               <div class="case-body">
                 <div><h4>Decisions</h4><ul>
-                  <li>Replaced an ivfflat index with HNSW. With 100 lists over 12 rows and one probe, every search read a single list, which looked like a weak model, not an index problem.</li>
-                  <li>Merged vector and keyword results by rank, not score. Cosine similarity runs 0 to 1 and text rank is unbounded, so blending scores means inventing a scale.</li>
-                  <li>Errors are scored separately from failures. When one query hit a DNS error, the harness refused to call that run a valid quality signal.</li>
-                  <li>A schema-drift check, because the embedding size is declared in three places that can't check each other, and a mismatch fails quietly.</li>
+                  <li>In the RAG agent, replaced an ivfflat index with HNSW. It had looked like a weak model: one wrong result at 0.18 similarity became five, led by the right one at 0.69.</li>
+                  <li>The judge never sees which setup wrote an answer. It marks single facts, and code decides pass or fail.</li>
+                  <li>Ranges are resampled by question, not by answer, because five runs of one question aren't five separate questions.</li>
+                  <li>The public MCP server holds no paid key and reads through row-level security, so there's nothing on it to run up a bill with.</li>
                 </ul></div>
                 <div><h4>Trade-offs</h4><ul>
-                  <li>Six documents and eight test queries: enough to catch real bugs, not a benchmark.</li>
-                  <li>An LLM judge is itself a model. Its scores are logged with its reasoning so they can be checked.</li>
+                  <li>It grades written answers. It doesn't test whether an agent can fix a real database.</li>
+                  <li>Five grading rules rejected correct advice. I fixed them for every setup, graded those answers again, and kept the earlier scores in the README.</li>
                 </ul></div>
                 <div><h4>What I'd do differently</h4><ul>
-                  <li>Grow the corpus and the test set together. The one real failure (file uploads) was a gap in the docs I ingested, not in retrieval, and the eval was right to separate the two.</li>
+                  <li>Give agents real tasks on a live database. That's also the fairer test of skills, which made no clear difference on written questions.</li>
                 </ul></div>
               </div>
             </details>
@@ -272,7 +273,7 @@
           <a class="zoom" href="img/supavisor.jpg" aria-label="Open full-size screenshot"><img src="img/supavisor.jpg" width="1600" height="1000" loading="lazy" alt="GitHub issue supabase/supavisor #1051: a serializable transaction can silently discard all its writes"></a>
           <div class="side-body">
             <h3>supabase/supavisor #1051</h3>
-            <p><strong>Narrowed a pooler bug that silently drops writes to prepared statements:</strong> 10 of 16 runs failed with them on, 0 of 16 off.</p>
+            <p><strong>Narrowed a silent lost-write bug to prepared statements:</strong> 10 of 16 runs failed with them on, 0 of 16 off. The cause turned out to be the postgres.js client, fixed in version 4.</p>
             <div class="links">
               <a href="https://github.com/supabase/supavisor/issues/1051" target="_blank" rel="noopener">Issue ↗</a>
               <a href="https://github.com/brianmgray/supabase-pool-bug-repro/pull/1" target="_blank" rel="noopener">My repro PR ↗</a>
@@ -285,8 +286,8 @@
             <h3>Occuralog</h3>
             <p><strong>Builds an order's timeline from a WhatsApp export</strong> in Urdu, Roman Urdu and English, and flags delays that were never followed by a dispatch.</p>
             <div class="links">
-              <a href="https://kashaff-codes.github.io/occuralog/" target="_blank" rel="noopener">Live demo ↗</a>
-              <a href="https://github.com/kashaff-codes/occuralog" target="_blank" rel="noopener">Repo ↗</a>
+              <a href="https://occurisai.github.io/occuralog/" target="_blank" rel="noopener">Live demo ↗</a>
+              <a href="https://github.com/occurisai/occuralog" target="_blank" rel="noopener">Repo ↗</a>
             </div>
           </div>
         </article>
@@ -305,7 +306,7 @@
           <a class="zoom" href="img/apollo.jpg" aria-label="Open full-size screenshot"><img src="img/apollo.jpg" width="1600" height="1000" loading="lazy" alt="APOLLO-M: a table of 24 communities ranked by instability"></a>
           <div class="side-body">
             <h3>APOLLO-M</h3>
-            <p><strong>Ranks 24 online communities by instability</strong>, with a 4 ms warm first byte and row-level security as the auth boundary. The pipeline I audit in my preprint.</p>
+            <p><strong>Tracks toxicity in online communities</strong>, with a 4 ms warm first byte and row-level security as the auth boundary. My own audit found its toxicity levels repeat between datasets and its instability score doesn't.</p>
             <div class="links">
               <a href="https://apollo-m.vercel.app" target="_blank" rel="noopener">Live ↗</a>
               <a href="https://github.com/kashaff-codes/apollo-m" target="_blank" rel="noopener">Repo ↗</a>
@@ -402,7 +403,7 @@
         <div class="panel" data-m="rise">
           <span class="q-idx">Preprint · Sole author · 2026</span>
           <h3>A Known-Answer Audit for Deployed Measurement Systems</h3>
-          <p>I planted known answers in my own deployed pipeline and found two components silently returning fallback values for about 70% of observations. I withdrew the headline claim when the confidence intervals didn't support it.</p>
+          <p>I planted known answers in my own deployed pipeline and found two components silently returning fallback values for about 70% of observations. I withdrew the headline claim when the confidence intervals didn't support it. Since then I've corrected one more finding: most of the gap I blamed on the forecaster came from comparing unequal time windows.</p>
           <div class="links">
             <a href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">Read the preprint ↗</a>
             <a href="https://orcid.org/0009-0000-8981-7161" target="_blank" rel="noopener">ORCID ↗</a>
@@ -427,7 +428,7 @@
       </div>
       <div class="badges">
         <div class="badge" data-m="zoom"><span class="px">Unlocked</span><b>Published</b><small>Sole-author preprint, 2026</small></div>
-        <div class="badge" data-m="zoom" data-d=".05"><span class="px">Unlocked</span><b>Upstream fix</b><small>supabase-lite PR #1, 13 new tests</small></div>
+        <div class="badge" data-m="zoom" data-d=".05"><span class="px">Unlocked</span><b>Upstream pull request</b><small>supabase-lite PR #1, open, 13 new tests</small></div>
         <div class="badge" data-m="zoom" data-d=".1"><span class="px">Unlocked</span><b>Solo hackathon build</b><small>Occuris Echo, Sep 2026</small></div>
         <div class="badge" data-m="zoom" data-d=".15"><span class="px">Unlocked</span><b>On stage</b><small>Pitched at ITCN Asia, Karachi, Sep 2026</small></div>
         <div class="badge" data-m="zoom" data-d=".2"><span class="px">Unlocked</span><b>Youth speaker</b><small>Government of Sindh dialogue, 500+ attendees</small></div>
@@ -462,7 +463,7 @@
 
   <footer class="foot wrap">
     <div class="foot-inner">
-      <span>© 2026 Kashaf Fatima · Karachi · Last updated 29 Oct 2026</span>
+      <span>© 2026 Kashaf Fatima · Karachi · Last updated 27 Dec 2026</span>
       <nav aria-label="Contact">
         <a href="mailto:kash.fatima7@gmail.com">Email</a>
         <a href="https://github.com/kashaff-codes" target="_blank" rel="noopener">GitHub</a>
