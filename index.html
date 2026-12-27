@@ -1,484 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kashaf Fatima — AI Engineer · Agents &amp; Evals</title>
-  <meta name="description" content="AI engineer and founder of Occuris AI. I build AI agents, and the tests that catch them being confidently wrong.">
-  <meta name="author" content="Kashaf Fatima">
-  <meta name="theme-color" content="#1E3436">
-  <link rel="canonical" href="https://kashaff-codes.github.io/Portfolio/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EEF3F7'/%3E%3Ctext x='31' y='45' font-family='Times New Roman,serif' font-size='38' text-anchor='middle' fill='%23400849'%3EK%3C/text%3E%3Ccircle cx='48' cy='16' r='5' fill='%23DA7B93'/%3E%3C/svg%3E">
-  <link rel="apple-touch-icon" href="https://kashaff-codes.github.io/Portfolio/og-image.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Kashaf Fatima">
-  <meta property="og:title" content="Kashaf Fatima — Building and evaluating AI agents">
-  <meta property="og:description" content="AI engineer and founder of Occuris AI. I build AI agents, and the tests that catch them being confidently wrong.">
-  <meta property="og:url" content="https://kashaff-codes.github.io/Portfolio/">
-  <meta property="og:image" content="https://kashaff-codes.github.io/Portfolio/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kashaf Fatima — Building and evaluating AI agents">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kashaf Fatima — Building and evaluating AI agents">
-  <meta name="twitter:description" content="AI engineer and founder of Occuris AI. I build AI agents, and the tests that catch them being confidently wrong.">
-  <meta name="twitter:image" content="https://kashaff-codes.github.io/Portfolio/og-image.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=22">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kashaf Fatima, AI engineer</title>
+<meta name="description" content="AI engineer and founder of Occuris AI. I build AI agents, and the tests that catch them being confidently wrong.">
+<meta name="author" content="Kashaf Fatima"><meta name="theme-color" content="#0f2f35">
+<link rel="canonical" href="https://kashaff-codes.github.io/Portfolio/"><link rel="apple-touch-icon" href="https://kashaff-codes.github.io/Portfolio/share.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kashaf Fatima">
+<meta property="og:title" content="Kashaf Fatima, AI engineer">
+<meta property="og:description" content="AI engineer and founder of Occuris AI. I build AI agents, and the tests that catch them being confidently wrong.">
+<meta property="og:url" content="https://kashaff-codes.github.io/Portfolio/">
+<meta property="og:image" content="https://kashaff-codes.github.io/Portfolio/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kashaf Fatima. I build AI agents, and the tests that catch them being confidently wrong. Beside it, rows of 3D game pieces with one pink piece out of step.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%23ff6f8e' d='M1 1h9v1h1v5h-1v1H5v1H4v1H3V8H1V7H0V2h1z'/%3E%3Cpath fill='%230f2f35' d='M2 3h2v2H2zM7 3h2v2H7z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/sofia-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <canvas id="water" aria-hidden="true"></canvas>
-  <canvas id="sea" aria-hidden="true"></canvas>
-  <div id="grain" aria-hidden="true"></div>
-
-  <header class="bar">
-    <div class="wrap bar-inner">
-      <nav aria-label="Sections">
-        <a href="#work">01. Work</a>
-        <a href="#how">02. How I work</a>
-        <a href="#experience">03. Experience</a>
-        <a href="#writing">04. Writing</a>
-        <a href="#contact">05. Contact</a>
-      </nav>
-      <a class="bar-cta glass" href="Kashaf_Fatima_Resume.pdf" download>Resume ↓</a>
-      <details class="menu" id="menu">
-        <summary class="glass" aria-label="Open section menu">Menu</summary>
-        <nav class="glass" aria-label="Sections">
-          <a href="#work">01. Work</a>
-          <a href="#how">02. How I work</a>
-          <a href="#experience">03. Experience</a>
-          <a href="#writing">04. Writing</a>
-          <a href="#contact">05. Contact</a>
-          <a href="Kashaf_Fatima_Resume.pdf" download>Resume (PDF)</a>
-        </nav>
-      </details>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="bar"><nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn slim" href="Kashaf_Fatima_Resume.pdf" download>Resume (PDF)</a></header>
+<main>
+  <section class="hero">
+    <div id="stage" tabindex="-1" aria-label="Game: move left and right and shoot the marching pieces"><img class="still" src="game.webp" width="1158" height="1080" alt="Rows of teal 3D game pieces marching in step, with one pink piece out of step."></div>
+    <div class="intro">
+      <h1>Kashaf Fatima</h1>
+      <p class="hook">I build AI agents, and the tests that catch them being confidently wrong.</p>
+      <p>Founder of Occuris AI. Before that, AI/ML engineer at ProForecast (UK). Based in Karachi, open to roles remote or in Karachi.</p>
+      <p class="acts"><a class="btn main big" href="#work">See my work</a><button type="button" class="btn" id="play">Play the game</button><a class="btn" href="mailto:kash.fatima7@gmail.com">Email me</a></p>
     </div>
-  </header>
+    <div id="hud" hidden><p><span>Score <b id="score">0</b></span><span>Lives <b id="lives">3</b></span><span>Wave <b id="wave">1 of 3</b></span></p><p id="note" role="status"></p><button type="button" class="btn slim" data-leave>Leave the game</button></div>
+    <div id="over" hidden><h2 id="over-title"></h2><p id="over-text"></p><p class="acts"><button type="button" class="btn main" id="again">Play again</button><button type="button" class="btn" data-leave>Leave the game</button></p></div>
+  </section>
+  <section id="work"><h2>Work</h2>
+    <ul class="deck" id="deck">
+      <li class="card" style="--n:-2;--a:2"><img src="img/transistor.jpg" alt="" width="1600" height="1000"><div class="body"><h3>Transistor Computer</h3><p class="xyz"><b>26,928</b> simulated transistors form a computer that runs RSA, and its secret key leaks through its power use.</p><p class="how">I built each layer only from the one below, then attacked it, defended it and broke it again.</p><p class="acts"><button type="button" class="btn main" data-open="p-transistor-computer">Open project</button><a class="btn" href="https://kashaff-codes.github.io/transistor-computer/" target="_blank" rel="noopener">Play it</a></p></div></li>
+      <li class="card" style="--n:-1;--a:1"><img src="img/echo.jpg" alt="" width="1600" height="1000"><div class="body"><h3>Occuris Echo</h3><p class="xyz"><b>57 of 57</b> test cases passed. One spoken sentence becomes the email, the booking and the Slack message.</p><p class="how">Rules settle the request first, Claude only fills gaps, and nothing is sent without a yes.</p><p class="acts"><button type="button" class="btn main" data-open="p-occuris-echo">Open project</button><a class="btn" href="https://github.com/occurisai/occuris-echo" target="_blank" rel="noopener">Repo</a></p></div></li>
+      <li class="card" style="--n:0;--a:0"><img src="img/hunt.jpg" alt="" width="1600" height="1000"><div class="body"><h3>Occuris Hunt</h3><p class="xyz"><b>No log data</b> leaves the building. Ask in plain English, and see the raw events behind each finding.</p><p class="how">I lead the project, and built its test harness and MCP server.</p><p class="acts"><button type="button" class="btn main" data-open="p-occuris-hunt">Open project</button><a class="btn" href="mailto:kash.fatima7@gmail.com?subject=Occuris%20Hunt%20demo">Ask for a demo</a></p></div></li>
+      <li class="card" style="--n:1;--a:1"><img src="img/conformance.jpg" alt="" width="1600" height="1000"><div class="body"><h3>Supabase Lite Conformance Kit</h3><p class="xyz"><b>7 causes</b> of silently wrong data found in Supabase Lite, plus an upgrade bug that stops every user signing in.</p><p class="how">I sent the same 83 calls to Lite and to real Supabase, then traced each difference to its source.</p><p class="acts"><button type="button" class="btn main" data-open="p-supabase-lite-conformance-kit">Open project</button><a class="btn" href="https://kashaff-codes.github.io/supalite-conformance/" target="_blank" rel="noopener">Live report</a></p></div></li>
+      <li class="card" style="--n:2;--a:2"><img src="img/ai-eval.jpg" alt="" width="1600" height="1000"><div class="body"><h3>supabase-ai-eval</h3><p class="xyz"><b>75% to 94%</b> of Claude Haiku's answers fully right, once it could search Supabase's docs.</p><p class="how">I ran 52 questions five times each across models and setups, and graded 2,080 answers.</p><p class="acts"><button type="button" class="btn main" data-open="p-supabase-ai-eval">Open project</button><a class="btn" href="https://supabase-ai-eval.vercel.app" target="_blank" rel="noopener">Live results</a></p></div></li></ul>
+    <p class="center"><button type="button" class="btn main big" id="more" aria-expanded="false" aria-controls="reel"><span>See more of my work</span></button></p>
+    <div class="reel" id="reel" hidden><ul class="rest" id="rest">
+      <li><button type="button" class="tile" data-open="p-pehchaan" data-how="I added newer AI voices to the training data and kept two engines out as the test."><img src="img/pehchaan.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>Pehchaan (پہچان)</strong><span>Flags 83% of files from an AI voice engine it never trained on, up from 8% one version earlier.</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-om-toolload" data-how="Mastra has it open as a bug, and another developer ran my benchmark to test a fix."><img src="img/om-toolload.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>om-toolload</strong><span>Open source: 16 to 32 of 38 questions answered from Mastra's agent memory, double its default (exploratory run).</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-cerebro" data-how="Claude finds and cites the evidence, and code turns it into the verdict."><img src="img/cerebro.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>CEREBRO</strong><span>Got 35 of 36 test claims right, and marked all 3 made-up ones "unverified".</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-bank-voice-agent" data-how="It takes the PIN by keypad only, asks before blocking a card, and lets a supervisor take over."><img src="img/bank-agent.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>Bank voice agent</strong><span>Helps bank customers by phone in English, Urdu and Roman Urdu. It understood 110 of 114 new requests.</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-supabase-supavisor-1051" data-how="The cause turned out to be the postgres.js client, fixed in version 4."><img src="img/supavisor.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>supabase/supavisor #1051</strong><span>Open source: narrowed a silent lost-write bug to prepared statements. 10 of 16 runs failed with them on, 0 of 16 off.</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-occuralog" data-how="It looks for delays that were never followed by a dispatch."><img src="img/occuralog.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>Occuralog</strong><span>Turns a WhatsApp export in Urdu, Roman Urdu or English into an order timeline, and flags delays.</span></span></button></li>
+      <li><button type="button" class="tile" data-open="p-apollo-m" data-how="Its toxicity levels repeat between datasets. Its instability score doesn't, and I say so."><img src="img/apollo.jpg" alt="" width="1600" height="1000" loading="lazy"><span class="cap"><strong>APOLLO-M</strong><span>Tracks toxicity in online communities. My own audit showed which of its scores hold up.</span></span></button></li></ul><p class="center"><button type="button" class="btn slim" id="hold">Pause</button></p></div>
+    <div class="peek" id="peek" aria-hidden="true" hidden><img alt="" width="1600" height="1000"><div><h3></h3><p class="line"></p><p class="how"></p><p class="acts"></p></div></div></section>
+  <section id="experience"><svg data-v="0.3" style="left:80%;top:4%;width:150px" class="px drift" viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg data-v="-0.22" style="left:86%;top:52%;width:200px" class="px drift" viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><h2>Experience</h2>
+      <article class="job"><p class="when">Jan 2026 – Present, Karachi (hybrid)</p><div><h3>Founder &amp; Lead AI Engineer, Occuris AI</h3><p class="result">Caught 87 of 100 planted supply problems (95% CI 79–92%) across 300+ items in a six-month pilot with NKE Technica (US industrial equipment).</p>
+        <details><summary>What I did there</summary><ul><li>Tested the procurement and inventory agents against a known-answer set and tuned them to prefer false alarms over misses.</li><li>Put a human approval gate in front of every irreversible action by agents that run on schedules and events (LangGraph, FastAPI, React), routed through Occuris Echo for sign-off over Gmail or Slack.</li><li>Kept agents free of single-provider lock-in: they run on Claude, Grok or Ollama, and every answer records the model that produced it.</li><li>Made tenant isolation a database guarantee: the tenant comes from the verified Supabase Auth session, with row-level security on every table.</li><li>Lead a team of three. Pitched Occuris at ITCN Asia, Karachi, Sep 2026.</li><li>Lead Occuris Hunt, an on-premises AI threat-hunting assistant. Led the client demo in November 2026, and the client asked us to keep building it inside its own SIEM.</li><li>Demoed an English and Urdu bank voice agent to a contact-centre technology company in December 2026.</li></ul><p class="acts"><a class="btn" href="https://occuris.pages.dev/" target="_blank" rel="noopener">Company website</a> <a class="btn" href="https://www.linkedin.com/company/occurisai" target="_blank" rel="noopener">Company LinkedIn</a></p></details></div></article>
+      <article class="job"><p class="when">Nov 2026 – Present, remote, full-time</p><div><h3>Online Teacher, Ontario International School</h3><p class="result">Teach and assess Grade 11 and 12 students across five Ontario courses: Computer Science, two levels of English, Families in Canada, and Anthropology, Psychology and Sociology.</p>
+        <details><summary>What I did there</summary><ul><li>Run live presentation assessments, grade coursework and final exams, and write feedback on each piece.</li><li>Explain technical topics to beginners, which is the same skill I use with clients.</li><li>Tutored school and university students since 2021, including Python, operating systems and databases.</li></ul></details></div></article>
+      <article class="job"><p class="when">Sep 2024 – Mar 2026</p><div><h3>AI/ML Engineer, ProForecast (UK, remote)</h3><p class="result">Raised PROPILOT's answer accuracy from 43% to 82%, measured on an eval set I built from real Sage 50 client queries.</p>
+        <details><summary>What I did there</summary><ul><li>Fixed semantic-search and intent failures with BERT/RoBERTa embeddings, scoring each answer on intent and the figure returned.</li><li>Delivered 12-month forecasts for clients in Germany, the US and elsewhere by building RAPIER's pipeline over 18 months of client finance and warehouse data on HDFS, Spark and Snowflake.</li><li>Shipped every change to both production products (Django, DRF, TensorFlow) through pull-request review, and wrote both products' technical documentation.</li></ul></details></div></article>
+      <article class="job"><p class="when">Aug 2026 – Oct 2026, alongside Occuris AI</p><div><h3>AI Engineer Intern, VS Systems Pvt Ltd</h3><p class="result">Built a RAG assistant over 100 internal documents that employees and engineering teams use to find company knowledge.</p>
+        <details><summary>What I did there</summary><ul><li>Wrote a 50-question evaluation covering accuracy, retrieval relevance, hallucination and consistency, then used it to find unreliable answers and improve retrieval and prompts.</li><li>Put three kinds of machine learning model (classification, anomaly detection and forecasting) into ERP applications through REST APIs, with input validation and error handling.</li><li>Built three agent workflows for database queries, information lookup and operational reports, each limited by the user's role.</li><li>Took part in code reviews with senior engineers and in integration testing.</li></ul></details></div></article>
+      <article class="job"><p class="when">Jul 2026 – Sep 2026, alongside Occuris AI</p><div><h3>Data Sciences Track, 10Pearls (Shine program)</h3><p class="result">Cut air-quality forecast error (RMSE) from 8.63 to 7.74 for Karachi with a pipeline that retrains itself every hour.</p>
+        <details><summary>What I did there</summary><ul><li>Built Pearls AQI Predictor: three-day air-quality forecasts on a fully serverless stack.</li><li>Hourly GitHub Actions jobs fetch pollutant and weather data, build ~150 features, retrain and compare seven model families, and promote the best to a model registry with no manual step.</li><li>R² rose from 0.21 to 0.36 after adding known-future weather; SHAP showed the model learned that more wind means lower AQI.</li></ul><p class="acts"><a class="btn" href="https://pearls-aqi-predictor-5upvktvwg4pwnegfofuvoi.streamlit.app" target="_blank" rel="noopener">Live dashboard</a> <a class="btn" href="https://github.com/kashaff-codes/pearls-aqi-predictor" target="_blank" rel="noopener">Repo</a></p></details></div></article>
+      <article class="job"><p class="when">Feb 2025 – Mar 2025</p><div><h3>Intern, Front End and Machine Learning, Trust Nexus</h3><p class="result">Worked across a product's app, backend and chatbot.</p>
+        <details><summary>What I did there</summary><ul><li>Built app screens in Flutter.</li><li>Developed backend APIs.</li><li>Worked on the chatbot and its language processing.</li></ul></details></div></article></section>
+  <section id="talks"><h2>Demos and talks</h2><ul class="talks">
+      <li><span class="when">Dec 2026</span><span>Live demo of a bank voice agent to the CEO and solution architect of a contact-centre technology company, Karachi</span></li>
+      <li><span class="when">Nov 2026</span><span>Live demo of Occuris Hunt at a security company's office, Karachi</span></li>
+      <li><span class="when">Oct 2026</span><span>Recorded demo of om-toolload</span><a href="https://youtu.be/xpHd0-6P4N8" target="_blank" rel="noopener" aria-label="Watch: Recorded demo of om-toolload">Watch</a></li>
+      <li><span class="when">Sep 2026</span><span>Pitched Occuris AI at ITCN Asia, Karachi</span></li></ul></section>
+  <section id="about"><svg data-v="0.26" style="left:74%;top:6%;width:130px" class="px drift" viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg data-v="-0.34" style="left:90%;top:62%;width:90px" class="px drift" viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><h2>How I work</h2><ul class="rules">
+        <li>I assume the AI is wrong until a test says otherwise.</li>
+        <li>When the rules can't decide, the agent asks. It doesn't guess.</li>
+        <li>Anything that can't be undone waits for a person to say yes.</li></ul>
+    <p class="note">I wrote the method up as a sole-author preprint on auditing a deployed AI pipeline.</p>
+    <p class="acts"><a class="btn main" href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">Read the preprint</a><button type="button" class="btn" data-open="writing">Writing</button><button type="button" class="btn" data-open="skills">Skills</button><button type="button" class="btn" data-open="milestones">Milestones</button><button type="button" class="btn" data-open="certs">Certifications</button></p></section>
+  <div class="march" aria-hidden="true"><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg class="px odd" viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM2 7h1v1h-1z"/></svg><svg class="px " viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg></div>
+  <section id="contact"><svg data-v="0.2" style="left:70%;top:18%;width:240px" class="px drift" viewBox="0 0 11 8" aria-hidden="true"><path d="M0 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM0 7h1v1h-1zM3 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1z"/></svg><h2>Let's talk</h2><p>I'm open to AI engineering and design engineering roles, remote or in Karachi. Email is the fastest way to reach me.</p><p class="acts"><a class="btn main" href="mailto:kash.fatima7@gmail.com">kash.fatima7@gmail.com</a><a class="btn" href="https://github.com/kashaff-codes" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/kashaffatimaa/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="Kashaf_Fatima_Resume.pdf" download>Resume (PDF)</a></p>
+    <footer>© 2026 Kashaf Fatima, Karachi, Last updated 28 Dec 2026</footer></section>
+</main>
 
-  <aside class="depth" aria-hidden="true"><div class="depth-line"><i></i></div><span class="depth-read">0 m</span></aside>
-
-  <main id="top">
-    <!-- Surface: who, what, one proof number, contact -->
-    <section class="wrap hero">
-      <div class="hero-text">
-        <p class="eyebrow">AI Engineer · Agents &amp; Evals · Founder</p>
-        <h1 class="name" aria-label="Kashaf Fatima"><span class="n1" data-text="KASHAF" data-color="#EEF2F4">Kashaf</span><span class="n2" data-text="FATIMA" data-color="#8FD9CF">Fatima<i class="spark" aria-hidden="true">✦</i></span></h1>
-        <div class="hero-copy">
-        <p class="hook">I build AI agents, and the tests that catch them <em>being confidently wrong.</em></p>
-        <p class="sub">Founder of Occuris AI. Before that, AI/ML engineer at ProForecast (UK). Based in Karachi, open to roles remote or in Karachi.</p>
-        <div class="proof glass">
-          <div class="num"><span data-count="43">43</span>% → <em><span data-count="82">82</span>%</em></div>
-          <p><span class="mono">High score</span>Answer accuracy of a production finance assistant at ProForecast, on an eval set I built from real client queries.</p>
-        </div>
-        <div class="actions">
-          <a href="mailto:kash.fatima7@gmail.com" class="btn primary">Email me <span class="arrow">→</span></a>
-          <a href="https://github.com/kashaff-codes" target="_blank" rel="noopener" class="btn">GitHub</a>
-          <a href="https://www.linkedin.com/in/kashaf-fatima-jaffri67/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-          <a href="Kashaf_Fatima_Resume.pdf" download class="btn">Resume (PDF)</a>
-        </div>
-        <p class="paper">✦ <a href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">Sole-author preprint on auditing a deployed ML pipeline</a></p>
-        </div>
-      </div>
-      <canvas id="lens" aria-hidden="true"></canvas>
-      <canvas id="school" aria-hidden="true"></canvas>
-      <div class="hero-foot">
-        <span class="hunt">✦ One fish here is <b>confidently wrong</b>. Click it.</span>
-        <span>Scroll to dive ↓</span>
-      </div>
-    </section>
-
-    <!-- Work -->
-    <div class="marquee" aria-hidden="true"><div class="marquee-track" data-m="marquee">Selected work ✦ Agents ✦ Evals ✦ Open source ✦ Selected work ✦ Agents ✦ Evals ✦ Open source ✦</div></div>
-    <section class="wrap zone" id="work">
-      <div class="head" data-m="rise">
-        <span class="idx">01</span>
-        <h2 data-m="words"><span class="w"><span>Selected</span></span> <span class="w"><span><em>work</em></span></span></h2>
-        <p>Best first. The bold line is the result; open a case study for the decisions behind it.</p>
-      </div>
-
-      <div class="quests" data-m="stack">
-        <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/echo.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/echo.jpg" width="1600" height="1000" loading="lazy" alt="Occuris Echo after one typed request: it has drafted a reply to Dr. Anita Patel, added the appointment to the calendar, drafted a Slack message to Priya, and asks 'Send it?'"></a></div>
-          <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 01</span><span class="q-meta">Hackathon · Sep 2026</span></div>
-            <h3>Occuris Echo</h3>
-            <p class="outcome">57/57 test cases with 0 silent failures. With the rules switched off, the same agent makes 3.</p>
-            <div class="facts">
-              <span><b>Problem:</b> For someone with a tremor or low vision, replying to a doctor, booking it and telling family is three apps and about 40 clicks. An agent can do it in one sentence, but they can't easily check what it did.</span>
-              <span><b>What I built:</b> A voice agent across Gmail, Calendar, Slack and Sheets. Rules settle the request first, Claude only fills gaps, it asks instead of guessing, and nothing irreversible goes out without a yes.</span>
-            </div>
-            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Claude</span><span class="tag">Google + Slack APIs</span></div>
-            <div class="links">
-              <a href="https://www.loom.com/share/6bd1cf3edd624f7abde12051eb732f79" target="_blank" rel="noopener">Loom demo ↗</a>
-              <a href="https://github.com/occurisai/occuris-echo" target="_blank" rel="noopener">Repo ↗</a>
-            </div>
-            <details class="case">
-              <summary>Case study · 1 min read</summary>
-              <div class="case-body">
-                <div><h4>Decisions</h4><ul>
-                  <li>Rules before the model. Claude only extracts mentions; resolving them still goes through the rules, so a model mistake becomes a question, not an action.</li>
-                  <li>The spoken read-back is built only from what each app reported, never from what the user said. Partial failures are stated: "Slack failed, nothing went out there."</li>
-                  <li>"What's waiting for a yes" is computed from the ledger (requested minus completed), never stored as a flag. A crash loses nothing.</li>
-                  <li>No vector memory. Nothing here needed similarity search, and it would have added a failure mode I couldn't measure.</li>
-                  <li>Tests check the state of in-memory copies of all four apps (emails sent, events created), never what the agent claims it did.</li>
-                </ul></div>
-                <div><h4>Trade-offs</h4><ul>
-                  <li>"At 2" means 2 pm for hours 1 to 7. It's a heuristic, so Echo says the time back and the user can catch it.</li>
-                  <li>The ledger lives in Google Sheets so users can read and edit their own memory, at the cost of a real database.</li>
-                  <li>The parser is English-only; anything off-script falls to the model and is tagged as such.</li>
-                </ul></div>
-                <div><h4>What I'd do differently</h4><ul>
-                  <li>Run speech recognition on the device. The browser sends audio to the cloud, which isn't acceptable for medical appointments.</li>
-                  <li>Test with disabled users. It's designed to WCAG 2.2, but designed isn't the same as tested.</li>
-                </ul></div>
-              </div>
-            </details>
-          </div>
-        </article>
-
-        <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/conformance.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/conformance.jpg" width="1600" height="1000" loading="lazy" alt="The Supabase Lite conformance report for @supabase/lite 0.11.0. It opens with one call, sb.from('people').select('id').gt('id', 'abc'): Supabase answers 400 with error 22P02, Lite answers 200 with no rows. Below, what the run found: 67 of 83 calls match on SQLite, 8 return wrong data with no error; after lite upgrade no user can sign in and the first inserts fail"></a></div>
-          <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 02</span><span class="q-meta">Open source · Oct–Dec 2026</span></div>
-            <h3>Supabase Lite Conformance Kit</h3>
-            <p class="outcome">Found that after <code>lite upgrade</code> to Supabase, no user can sign in and the first inserts fail, in Supabase's official Lite (@supabase/lite 0.11.0). Also 7 causes of silently wrong data and 2 CLI bugs, each with a repro. Before that, sent the prototype a pull request that fixes two bugs: passing cases 33 → 36.</p>
-            <div class="facts">
-              <span><b>Problem:</b> Supabase Lite runs Supabase apps on SQLite, so it only works if they behave the same as on Supabase (Postgres). Its own suite checks each request against an expected answer; it doesn't see what real app data, like mixed time zones, accented names or bad input, does differently.</span>
-              <span><b>What I built:</b> A kit that sends the same 83 supabase-js calls to real Supabase and to Lite, diffs the answers and ranks every difference, silent wrong data first. Each cause is traced to the PostgREST (Haskell) or GoTrue (Go) source that defines the correct behaviour, and to Lite's own docs. It also tests the upgrade path end to end: a Lite project is moved to Supabase with <code>lite upgrade</code>, then every row, sign-in, RLS rule and all 83 calls are checked again. The same calls also run on Lite's PGlite and Postgres backends.</span>
-            </div>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Go · Haskell (source)</span><span class="tag">GitHub Actions</span></div>
-            <div class="links">
-              <a href="https://kashaff-codes.github.io/supalite-conformance/" target="_blank" rel="noopener">Live report ↗</a>
-              <a href="https://www.loom.com/share/0997a4b3062d48a1b7e1e290dffcd052" target="_blank" rel="noopener">Loom walkthrough ↗</a>
-              <a href="https://github.com/kashaff-codes/supalite-conformance" target="_blank" rel="noopener">Repo ↗</a>
-              <a href="https://github.com/kashaff-codes/supalite-conformance/blob/main/docs/lite-findings.md" target="_blank" rel="noopener">Findings ↗</a>
-              <a href="https://github.com/olirice/supabase-lite/pull/1" target="_blank" rel="noopener">Prototype PR ↗</a>
-            </div>
-            <details class="case">
-              <summary>Case study · 1 min read</summary>
-              <div class="case-body">
-                <div><h4>Decisions</h4><ul>
-                  <li>Black-box only: the kit talks HTTP through supabase-js, so any Supabase-compatible server can be tested by changing a URL.</li>
-                  <li>One migration and one seed file for both sides: Lite loads the same Postgres migration as Supabase, and CI fails if the generated files are stale.</li>
-                  <li>When Supabase shipped its official Lite, I switched the target to it and kept the prototype run reproducible.</li>
-                  <li>No LLMs and no randomness in verdicts. Every version is pinned, so anyone can reproduce a run.</li>
-                  <li>Severity ranks silent wrong data first and declared gaps last, because the silent ones are what hurt users.</li>
-                  <li>Failures are grouped by root cause, so the report shows how many distinct problems exist, not just how many cases failed.</li>
-                  <li>Each upgrade cause is confirmed, not guessed: the kit repairs it on the upgraded project and runs all 83 calls again (71 → 83 passing).</li>
-                </ul></div>
-                <div><h4>Trade-offs</h4><ul>
-                  <li>No compatibility percentage. A single number would hide which differences matter.</li>
-                  <li>Error messages are never compared, only codes. Messages change between versions; codes are the contract.</li>
-                  <li>Differences don't fail the build, because they're the output. A <code>--fail-on S1</code> flag lets a project gate on them.</li>
-                </ul></div>
-                <div><h4>What I'd do differently</h4><ul>
-                  <li>Cover the rest of the upgrade path: today only <code>--target local</code> is tested, not the hosted target or moving signed-in sessions (<code>--migrate-sessions</code>).</li>
-                </ul></div>
-              </div>
-            </details>
-          </div>
-        </article>
-
-        <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/om-toolload.jpg" aria-label="Open full-size chart"><img data-m="settle" src="img/om-toolload.jpg" width="1600" height="1000" loading="lazy" alt="First study, on synthetic threads. Chart of accuracy against input tokens: Observational Memory scores 45% at about 2,200 tokens, OM with pinned values 76% at about 2,300, full context 61% at about 7,900, each with 95% confidence intervals"></a></div>
-          <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 03</span><span class="q-meta">Agent memory benchmark · Oct–Dec 2026</span></div>
-            <h3>om-toolload</h3>
-            <p class="outcome">On recorded support conversations, Mastra's Observational Memory answered 16 of 38 questions at its default settings. With my add-on it answered 32 (exploratory run). In the first study, on synthetic threads: 17 → 29 of 38 (p = 0.008).</p>
-            <div class="facts">
-              <span><b>Problem:</b> Mastra reports 94.87% for Observational Memory on LongMemEval, a benchmark with no tool outputs. Support agents live on order IDs, tracking numbers and amounts from tool calls, and nobody had measured whether OM keeps them.</span>
-              <span><b>What I built:</b> Three pre-registered studies of 40 known-answer cases each, an audit of the scorers themselves, and the fix as an npm package. Another developer has since run the benchmark and posted their own results.</span>
-            </div>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Mastra</span><span class="tag">Ollama</span><span class="tag">McNemar · bootstrap CIs</span></div>
-            <div class="links">
-              <a href="https://youtu.be/xpHd0-6P4N8" target="_blank" rel="noopener">Demo video ↗</a>
-              <a href="https://github.com/kashaff-codes/om-toolload" target="_blank" rel="noopener">Repo ↗</a>
-              <a href="https://www.npmjs.com/package/mastra-pinned-values" target="_blank" rel="noopener">npm package ↗</a>
-              <a href="https://github.com/mastra-ai/mastra/issues/28890" target="_blank" rel="noopener">Mastra issue ↗</a>
-            </div>
-            <details class="case">
-              <summary>Case study · 1 min read</summary>
-              <div class="case-body">
-                <div><h4>Decisions</h4><ul>
-                  <li>Committed the <a href="https://github.com/kashaff-codes/om-toolload/blob/main/PREREGISTRATION.md" target="_blank" rel="noopener">pre-registration</a> before any main-run result existed, including the cut lines and which scorer would be primary.</li>
-                  <li>Audited the LLM judge on 40 planted answers first. It passed 0 of 10 near-misses, so by the pre-registered rule it became the primary scorer.</li>
-                  <li>Every setup reads byte-identical seeded threads, so differences in answers come from memory alone.</li>
-                  <li>Each wrong answer is traced: was the value dropped by the Observer, or kept and missed by the agent? Those need different fixes.</li>
-                </ul></div>
-                <div><h4>Trade-offs</h4><ul>
-                  <li>The recorded-conversation study is one run on one small model, and I added the 32 of 38 setup after seeing the main results. That's why it's marked exploratory.</li>
-                  <li>My own long synthetic threads didn't show the loss at default settings. Only the recorded conversations did, so synthetic tests alone would have missed it.</li>
-                </ul></div>
-                <div><h4>What I'd do differently</h4><ul>
-                  <li>Test coding and research sessions, not only customer support, and repeat the recorded-conversation study on more models.</li>
-                </ul></div>
-              </div>
-            </details>
-          </div>
-        </article>
-
-        <article class="quest">
-          <div class="shot" data-m="wipe"><a class="zoom" href="img/ai-eval.jpg" aria-label="Open full-size screenshot"><img data-m="settle" src="img/ai-eval.jpg" width="1600" height="1000" loading="lazy" alt="The supabase-ai-eval site: how often Claude answers Supabase questions fully right with no tools, with docs search and with skills"></a></div>
-          <div class="quest-body">
-            <div class="q-top"><span class="q-idx">Quest 04</span><span class="q-meta">Agent benchmark + RAG agent · 2026</span></div>
-            <h3>supabase-ai-eval</h3>
-            <p class="outcome">Measured what Supabase's docs search adds to Claude: Haiku 5.5 went from 75% to 94% fully right. Sonnet 5.6 gained 2 points, which could be chance.</p>
-            <div class="facts">
-              <span><b>Problem:</b> Tools for AI agents often ship on a hunch. I wanted to know whether docs search and skills really beat no tools at all, by how much, and at what cost.</span>
-              <span><b>What I built:</b> A benchmark of 52 questions, up to four setups, three Claude models and five runs each: 2,080 graded answers with cost and spread. Checks on GitHub fail if quality drops. It sits beside a RAG agent with a live dashboard, and a docs search served as an MCP server on Supabase Edge Functions.</span>
-            </div>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">pgvector</span><span class="tag">Edge Functions</span></div>
-            <div class="links">
-              <a href="https://supabase-ai-eval.vercel.app" target="_blank" rel="noopener">Live results ↗</a>
-              <a href="https://github.com/kashaff-codes/supabase-ai-eval" target="_blank" rel="noopener">Repo ↗</a>
-            </div>
-            <details class="case">
-              <summary>Case study · 1 min read</summary>
-              <div class="case-body">
-                <div><h4>Decisions</h4><ul>
-                  <li>In the RAG agent, replaced an ivfflat index with HNSW. It had looked like a weak model: one wrong result at 0.18 similarity became five, led by the right one at 0.69.</li>
-                  <li>The judge never sees which setup wrote an answer. It marks single facts, and code decides pass or fail.</li>
-                  <li>Ranges are resampled by question, not by answer, because five runs of one question aren't five separate questions.</li>
-                  <li>The public MCP server holds no paid key and reads through row-level security, so there's nothing on it to run up a bill with.</li>
-                </ul></div>
-                <div><h4>Trade-offs</h4><ul>
-                  <li>It grades written answers. It doesn't test whether an agent can fix a real database.</li>
-                  <li>Five grading rules rejected correct advice. I fixed them for every setup, graded those answers again, and kept the earlier scores in the README.</li>
-                </ul></div>
-                <div><h4>What I'd do differently</h4><ul>
-                  <li>Give agents real tasks on a live database. That's also the fairer test of skills, which made no clear difference on written questions.</li>
-                </ul></div>
-              </div>
-            </details>
-          </div>
-        </article>
-      </div>
-
-      <h3 class="side-head" data-m="rise">More I've built</h3>
-      <div class="side">
-        <article class="side-card" data-m="zoom">
-          <a class="zoom" href="img/occuris-site.jpg" aria-label="Open full-size screenshot"><img src="img/occuris-site.jpg" width="1600" height="1000" loading="lazy" alt="Occuris AI website: Your operations run on WhatsApp. Your decisions shouldn't. An isometric map of a supply chain from Dubai to Karachi, with a Roman Urdu dispatch message"></a>
-          <div class="side-body">
-            <h3>Occuris AI website</h3>
-            <p><strong>Built the company site:</strong> an interactive supply-chain map where you block a road and watch the agents work around it, plus the products, services and pilot offer.</p>
-            <div class="links">
-              <a href="https://occuris.pages.dev/" target="_blank" rel="noopener">Live site ↗</a>
-              <a href="https://www.linkedin.com/company/occurisai" target="_blank" rel="noopener">Company LinkedIn ↗</a>
-            </div>
-          </div>
-        </article>
-        <article class="side-card" data-m="zoom" data-d=".08">
-          <a class="zoom" href="img/supavisor.jpg" aria-label="Open full-size screenshot"><img src="img/supavisor.jpg" width="1600" height="1000" loading="lazy" alt="GitHub issue supabase/supavisor #1051: a serializable transaction can silently discard all its writes"></a>
-          <div class="side-body">
-            <h3>supabase/supavisor #1051</h3>
-            <p><strong>Narrowed a silent lost-write bug to prepared statements:</strong> 10 of 16 runs failed with them on, 0 of 16 off. The cause turned out to be the postgres.js client, fixed in version 4.</p>
-            <div class="links">
-              <a href="https://github.com/supabase/supavisor/issues/1051" target="_blank" rel="noopener">Issue ↗</a>
-              <a href="https://github.com/brianmgray/supabase-pool-bug-repro/pull/1" target="_blank" rel="noopener">My repro PR ↗</a>
-            </div>
-          </div>
-        </article>
-        <article class="side-card" data-m="zoom" data-d=".16">
-          <a class="zoom" href="img/occuralog.jpg" aria-label="Open full-size screenshot"><img src="img/occuralog.jpg" width="1600" height="1000" loading="lazy" alt="Occuralog landing page: Where is my order?"></a>
-          <div class="side-body">
-            <h3>Occuralog</h3>
-            <p><strong>Builds an order's timeline from a WhatsApp export</strong> in Urdu, Roman Urdu and English, and flags delays that were never followed by a dispatch.</p>
-            <div class="links">
-              <a href="https://occurisai.github.io/occuralog/" target="_blank" rel="noopener">Live demo ↗</a>
-              <a href="https://github.com/occurisai/occuralog" target="_blank" rel="noopener">Repo ↗</a>
-            </div>
-          </div>
-        </article>
-        <article class="side-card" data-m="zoom">
-          <a class="zoom" href="img/aqi.jpg" aria-label="Open full-size screenshot"><img src="img/aqi.jpg" width="1600" height="1000" loading="lazy" alt="Pearls AQI Predictor dashboard: Karachi air-quality forecast for the next three days"></a>
-          <div class="side-body">
-            <h3>Pearls AQI Predictor</h3>
-            <p><strong>Cut forecast error (RMSE) from 8.63 to 7.74</strong> with a pipeline that retrains and redeploys itself every hour. Built at 10Pearls.</p>
-            <div class="links">
-              <a href="https://pearls-aqi-predictor-5upvktvwg4pwnegfofuvoi.streamlit.app" target="_blank" rel="noopener">Live dashboard ↗</a>
-              <a href="https://github.com/kashaff-codes/pearls-aqi-predictor" target="_blank" rel="noopener">Repo ↗</a>
-            </div>
-          </div>
-        </article>
-        <article class="side-card" data-m="zoom" data-d=".08">
-          <a class="zoom" href="img/apollo.jpg" aria-label="Open full-size screenshot"><img src="img/apollo.jpg" width="1600" height="1000" loading="lazy" alt="APOLLO-M: a table of 24 communities ranked by instability"></a>
-          <div class="side-body">
-            <h3>APOLLO-M</h3>
-            <p><strong>Tracks toxicity in online communities</strong>, with a 4 ms warm first byte and row-level security as the auth boundary. My own audit found its toxicity levels repeat between datasets and its instability score doesn't.</p>
-            <div class="links">
-              <a href="https://apollo-m.vercel.app" target="_blank" rel="noopener">Live ↗</a>
-              <a href="https://github.com/kashaff-codes/apollo-m" target="_blank" rel="noopener">Repo ↗</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- The dive: how I work, in deep water -->
-    <section class="dive" id="how">
-      <canvas id="dive-lens" aria-hidden="true"></canvas>
-      <canvas id="reef" aria-hidden="true"></canvas>
-      <div class="wrap">
-        <div class="head" data-m="rise">
-        <span class="idx">02</span>
-        <h2 data-m="words"><span class="w"><span>Under</span></span> <span class="w"><span>the</span></span> <span class="w"><span><em>surface</em></span></span></h2>
-        <p>Three rules I build by.</p>
-      </div>
-        <div class="principles">
-          <div class="principle" data-m="rise"><span class="n">RULE 01</span><p><a href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">I assume the AI is wrong until a test says otherwise.</a></p><small>So every agent I ship comes with a known-answer test set. My preprint shows the method on my own pipeline.</small></div>
-          <div class="principle" data-m="rise" data-d=".1"><span class="n">RULE 02</span><p>When the rules can't decide, the agent asks. It doesn't guess.</p><small>One question costs a second. A confident wrong answer costs trust.</small></div>
-          <div class="principle" data-m="rise" data-d=".2"><span class="n">RULE 03</span><p>Anything that can't be undone waits for a person to say yes.</p><small>Emails, messages, purchase orders: a person approves first.</small></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="wrap zone" id="experience">
-      <div class="head" data-m="rise">
-        <span class="idx">03</span>
-        <h2 data-m="words"><span class="w"><span><em>Experience</em></span></span></h2>
-        <p>The headline result first; open each for the rest.</p>
-      </div>
-      <div class="levels" data-m="draw">
-        <article class="level" data-m="rise">
-          <div class="rail"><span class="when">Jan 2026 – Present · Karachi (hybrid)</span></div>
-          <div class="level-body">
-          <h3>Founder &amp; Lead AI Engineer <span>· Occuris AI</span><span class="pill now">Now</span></h3>
-          <p class="headline">Caught 87 of 100 planted supply problems (95% CI 79–92%) across 300+ items in a six-month pilot with NKE Technica (US industrial equipment).</p>
-          <details><summary>More</summary><ul>
-            <li>Tested the procurement and inventory agents against a known-answer set and tuned them to prefer false alarms over misses.</li>
-            <li>Put a human approval gate in front of every irreversible action by agents that run on schedules and events (LangGraph, FastAPI, React), routed through Occuris Echo for sign-off over Gmail or Slack.</li>
-            <li>Kept agents free of single-provider lock-in: they run on Claude, Grok or Ollama, and every answer records the model that produced it.</li>
-            <li>Made tenant isolation a database guarantee: the tenant comes from the verified Supabase Auth session, with row-level security on every table.</li>
-            <li>Lead a team of three. Pitched Occuris at ITCN Asia, Karachi, Sep 2026.</li>
-          </ul></details>
-          <div class="links">
-            <a href="https://occuris.pages.dev/" target="_blank" rel="noopener">Company website ↗</a>
-            <a href="https://www.linkedin.com/company/occurisai" target="_blank" rel="noopener">Company LinkedIn ↗</a>
-          </div>
-          </div>
-        </article>
-        <article class="level" data-m="rise">
-          <div class="rail"><span class="when">Sep 2024 – Mar 2026</span></div>
-          <div class="level-body">
-          <h3>AI/ML Engineer <span>· ProForecast (UK, remote)</span></h3>
-          <p class="headline">Raised PROPILOT's answer accuracy from 43% to 82%, measured on an eval set I built from real Sage 50 client queries.</p>
-          <details><summary>More</summary><ul>
-            <li>Fixed semantic-search and intent failures with BERT/RoBERTa embeddings, scoring each answer on intent and the figure returned.</li>
-            <li>Delivered 12-month forecasts for clients in Germany, the US and elsewhere by building RAPIER's pipeline over 18 months of client finance and warehouse data on HDFS, Spark and Snowflake.</li>
-            <li>Shipped every change to both production products (Django, DRF, TensorFlow) through pull-request review, and wrote both products' technical documentation.</li>
-          </ul></details>
-          </div>
-        </article>
-        <article class="level" data-m="rise">
-          <div class="rail"><span class="when">Jul 2026 – Sep 2026 · alongside Occuris AI</span></div>
-          <div class="level-body">
-          <h3>Data Science Intern <span>· 10Pearls (Shine program)</span><span class="pill intern">Internship</span></h3>
-          <p class="headline">Cut air-quality forecast error (RMSE) from 8.63 to 7.74 for Karachi with a pipeline that retrains itself every hour.</p>
-          <details><summary>More</summary><ul>
-            <li>Built Pearls AQI Predictor: three-day air-quality forecasts on a fully serverless stack.</li>
-            <li>Hourly GitHub Actions jobs fetch pollutant and weather data, build ~150 features, retrain and compare seven model families, and promote the best to a model registry with no manual step.</li>
-            <li>R² rose from 0.21 to 0.36 after adding known-future weather; SHAP showed the model learned that more wind means lower AQI.</li>
-          </ul></details>
-          </div>
-        </article>
-      </div>
-      <div class="skills" data-m="rise">
-        <span><b>Evals:</b> known-answer and differential testing, LLM-as-judge, regression checks in CI, bootstrap and binomial confidence intervals.</span>
-        <span><b>Agents &amp; LLMs:</b> LangGraph, MCP, RAG, pgvector, human-in-the-loop approval, Claude, Grok, OpenAI, Gemini, Ollama, PyTorch, TensorFlow.</span>
-        <span><b>Engineering:</b> Python, TypeScript, FastAPI, Django, React, PostgreSQL, Supabase RLS, Rust, Spark, Snowflake, AWS, Playwright, GitHub Actions; Go and Haskell (source reading).</span>
-      </div>
-    </section>
-
-    <!-- Writing + achievements -->
-    <section class="wrap zone" id="writing">
-      <div class="head" data-m="rise">
-        <span class="idx">04</span>
-        <h2 data-m="words"><span class="w"><span>Writing</span></span> <span class="w"><span>&amp;</span></span> <span class="w"><span><em>achievements</em></span></span></h2>
-        <p>Where I explain my work in long form.</p>
-      </div>
-      <div class="writing">
-        <div class="panel" data-m="rise">
-          <span class="q-idx">Preprint · Sole author · 2026</span>
-          <h3>A Known-Answer Audit for Deployed Measurement Systems</h3>
-          <p>I planted known answers in my own deployed pipeline and found two components silently returning fallback values for about 70% of observations. I withdrew the headline claim when the confidence intervals didn't support it. Since then I've corrected one more finding: most of the gap I blamed on the forecaster came from comparing unequal time windows.</p>
-          <div class="links">
-            <a href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">Read the preprint ↗</a>
-            <a href="https://orcid.org/0009-0000-8981-7161" target="_blank" rel="noopener">ORCID ↗</a>
-          </div>
-        </div>
-        <div class="panel" data-m="rise" data-d=".08">
-          <span class="q-idx">Substack</span>
-          <h3>Build logs</h3>
-          <p>Why I'm building a language before I know what it looks like: the case for building Occuralog as a library first, in the open.</p>
-          <div class="links">
-            <a href="https://kashaf00.substack.com/p/why-im-building-a-language-before" target="_blank" rel="noopener">Read the post ↗</a>
-            <a href="https://kashaf00.substack.com" target="_blank" rel="noopener">Substack ↗</a>
-          </div>
-        </div>
-        <div class="panel" data-m="rise" data-d=".16">
-          <span class="q-idx">Education</span>
-          <h3>Bahria University Karachi</h3>
-          <p>BS Computer Science (AI/ML specialization). Graduating January 2027.</p>
-          <div class="xp" role="progressbar" aria-label="Progress through the degree" aria-valuemin="0" aria-valuemax="100"><i id="xp-fill"></i></div>
-          <p id="xp-text" style="font-size:13px"></p>
-        </div>
-      </div>
-      <div class="badges">
-        <div class="badge" data-m="zoom"><span class="px">Unlocked</span><b>Published</b><small>Sole-author preprint, 2026</small></div>
-        <div class="badge" data-m="zoom" data-d=".05"><span class="px">Unlocked</span><b>Upstream pull request</b><small>supabase-lite PR #1, open, 13 new tests</small></div>
-        <div class="badge" data-m="zoom" data-d=".1"><span class="px">Unlocked</span><b>Solo hackathon build</b><small>Occuris Echo, Sep 2026</small></div>
-        <div class="badge" data-m="zoom" data-d=".15"><span class="px">Unlocked</span><b>On stage</b><small>Pitched at ITCN Asia, Karachi, Sep 2026</small></div>
-        <div class="badge" data-m="zoom" data-d=".2"><span class="px">Unlocked</span><b>Youth speaker</b><small>Government of Sindh dialogue, 500+ attendees</small></div>
-      </div>
-      <details class="box">
-        <summary>Certifications (12)</summary>
-        <div class="box-body">
-          <p>IBM: Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI · Agentic AI with LangChain and LangGraph · Generative AI Language Modeling with Transformers · Advanced RAG with Vector Databases and Retrievers · Fundamentals of Building AI Agents (Nov–Dec 2025)</p>
-          <p>Duke: Open Source LLMOps Solutions · GenAI and LLMs on AWS · Advanced Data Engineering (Nov 2025)</p>
-          <p>University of Michigan: Generative AI: Impact on Business and Society (Aug 2025) · SOAS: Understanding Research Methods (Jul 2025) · Forage: Tata GenAI Data Analytics, AWS Solutions Architecture (Jan 2026)</p>
-        </div>
-      </details>
-    </section>
-
-    <!-- Contact -->
-    <section class="wrap contact" id="contact">
-      <div class="final" data-m="rise">
-        <div>
-          <span class="avail"><i></i>Available for work</span>
-          <h2 data-m="words"><span class="w"><span>Let's</span></span> <span class="w"><span><em>talk.</em></span></span></h2>
-          <p>I'm open to AI engineering and design engineering roles, remote or in Karachi. Email is the fastest way to reach me.</p>
-        </div>
-        <div class="actions">
-          <a href="mailto:kash.fatima7@gmail.com" class="btn primary">kash.fatima7@gmail.com <span class="arrow">→</span></a>
-          <a href="https://github.com/kashaff-codes" target="_blank" rel="noopener" class="btn">GitHub</a>
-          <a href="https://www.linkedin.com/in/kashaf-fatima-jaffri67/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-          <a href="Kashaf_Fatima_Resume.pdf" download class="btn">Resume (PDF)</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot wrap">
-    <div class="foot-inner">
-      <span>© 2026 Kashaf Fatima · Karachi · Last updated 27 Dec 2026</span>
-      <nav aria-label="Contact">
-        <a href="mailto:kash.fatima7@gmail.com">Email</a>
-        <a href="https://github.com/kashaff-codes" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/kashaf-fatima-jaffri67/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="Kashaf_Fatima_Resume.pdf" download>Resume</a>
-      </nav>
-    </div>
-  </footer>
-
-  <dialog class="viewer" id="viewer" aria-label="Full-size screenshot">
-    <button type="button" id="viewer-close">Close ✕</button>
-    <img id="viewer-img" src="" alt="">
-  </dialog>
-  <div class="toast glass" id="toast" role="status" aria-live="polite"><span class="mono">Achievement unlocked</span>Found it. That's my job: finding the one that's confidently wrong.</div>
-
-  <script type="module" src="js/main.js?v=22"></script>
-</body>
-</html>
+  <dialog id="p-transistor-computer" class="sheet" aria-labelledby="p-transistor-computer-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-transistor-computer-t">Transistor Computer</h2><p class="when">Built from scratch, Dec 2026</p><p class="acts"><a class="btn" href="https://kashaff-codes.github.io/transistor-computer/" target="_blank" rel="noopener">Play it</a> <a class="btn" href="https://github.com/kashaff-codes/transistor-computer" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/transistor.jpg" alt="The Transistor Computer write-up, titled The key is in the power: a playable blueprint-blue screen where you read a chip's secret key from its power use" width="1600" height="1000" loading="lazy"><p class="result">A simulated 8-bit computer of 26,928 transistors that runs RSA correctly. Its secret key can then be read, all 16 bits, from its power use alone. 63 tests check it.</p><p><b>Problem:</b> Encryption can be sound on paper and still leak through the hardware that runs it. I wanted to see that happen from the lowest level up, not read about it.</p><p><b>What I built:</b> Transistors, then one gate, then memory, arithmetic, a processor, its own assembly language, and RSA on top. Each layer may only use the layer directly below it. Then I attacked it through power and glitches, defended it, and broke the defence.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Only one function touches transistors. Everything else is built from that one NAND gate.</li> <li>The fast simulator is checked against a slow reference one, node for node, on 200 random circuits. The processor matches its model on every cycle.</li> <li>The defence does the same work for every key, and its swap has a machine-checked proof. It still leaked: the proof covers the logic, not the power.</li> </ul></div> <div><h4>What it does not show</h4><ul> <li>It is a simulation with small teaching-size keys, not a real chip or real-world RSA.</li> <li>My first attack was flawed, because it counted the length of the recording. It stays in the repository, next to the version that replaced it.</li> <li>The idea and direction are mine. Claude Code was my coding partner, and the README says who did what.</li> </ul></div></div><p class="when">Built with Python, Assembly, AnTT proofs</p></div></dialog>
+  <dialog id="p-occuris-echo" class="sheet" aria-labelledby="p-occuris-echo-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-occuris-echo-t">Occuris Echo</h2><p class="when">Hackathon, Sep 2026</p><p class="acts"><a class="btn" href="https://github.com/occurisai/occuris-echo" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/echo.jpg" alt="Occuris Echo after one typed request: it has drafted a reply to Dr. Anita Patel, added the appointment to the calendar, drafted a Slack message to Priya, and asks 'Send it?'" width="1600" height="1000" loading="lazy"><p class="result">57/57 test cases with 0 silent failures. With the rules switched off, the same agent makes 3.</p><p><b>Problem:</b> For someone with a tremor or low vision, replying to a doctor, booking it and telling family is three apps and about 40 clicks. An agent can do it in one sentence, but they can't easily check what it did.</p><p><b>What I built:</b> A voice agent across Gmail, Calendar, Slack and Sheets. Rules settle the request first, Claude only fills gaps, it asks instead of guessing, and nothing irreversible goes out without a yes.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Rules before the model. Claude only extracts mentions; resolving them still goes through the rules, so a model mistake becomes a question, not an action.</li> <li>The spoken read-back is built only from what each app reported, never from what the user said. Partial failures are stated: "Slack failed, nothing went out there."</li> <li>"What's waiting for a yes" is computed from the ledger (requested minus completed), never stored as a flag. A crash loses nothing.</li> <li>No vector memory. Nothing here needed similarity search, and it would have added a failure mode I couldn't measure.</li> <li>Tests check the state of in-memory copies of all four apps (emails sent, events created), never what the agent claims it did.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>"At 2" means 2 pm for hours 1 to 7. It's a heuristic, so Echo says the time back and the user can catch it.</li> <li>The ledger lives in Google Sheets so users can read and edit their own memory, at the cost of a real database.</li> <li>The parser is English-only; anything off-script falls to the model and is tagged as such.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Run speech recognition on the device. The browser sends audio to the cloud, which isn't acceptable for medical appointments.</li> <li>Test with disabled users. It's designed to WCAG 2.2, but designed isn't the same as tested.</li> </ul></div></div><p class="when">Built with Python, FastAPI, Claude, Google + Slack APIs</p></div></dialog>
+  <dialog id="p-occuris-hunt" class="sheet" aria-labelledby="p-occuris-hunt-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-occuris-hunt-t">Occuris Hunt</h2><p class="when">Occuris AI product, Nov 2026 – Present</p><p class="acts"><a class="btn" href="mailto:kash.fatima7@gmail.com?subject=Occuris%20Hunt%20demo">Ask for a demo</a></p>
+    <img class="lead" src="img/hunt.jpg" alt="Occuris Hunt on made-up data: asked whether anyone tried lots of passwords and then got in, it found 215 matching events and lists findings that each link to their evidence" width="1600" height="1000" loading="lazy"><p class="result">Ask a security question in plain English and get findings that link to the raw events behind them, with no log data leaving the building. Demoed on site to a Karachi security company, which asked us to keep building it inside its own SIEM.</p><p><b>Problem:</b> Security analysts have more alerts than time, and banks can't send their logs to a cloud AI. An assistant that invents a finding is worse than none.</p><p><b>What I built:</b> I lead the project and led the client demo, with Rizwan Saleem and Muntaha Jabbar. I built its evaluation harness, the Wazuh connector, and an MCP server that lets an analyst's local AI assistant read results and propose hunts. Hunt writes the query, shows it, and runs it read-only once an analyst approves. When the evidence isn't there, it says so.</p><p>This is a private product, so there is no public repo.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>The MCP server has five tools, and none of them can approve or run a hunt. Only a person can, on Hunt's own screen.</li> <li>On Wazuh the model never writes the query. Hunt runs only entries from a verified library, so a question it doesn't cover gets no query.</li> <li>Text from logs is treated as data, never as instructions, because an attacker can write to a log.</li> <li>The model runs locally through Ollama, and the app refuses to connect outside the private network.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>Hunt only reads. It doesn't block or contain anything.</li> <li>The Wazuh connector has been tested on a local setup with synthetic attacks, not yet on a client's live system.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Test on a client's own alerts earlier. Synthetic attacks are cleaner than real ones.</li> </ul></div></div><p class="when">Built with Python, FastAPI, Ollama, MCP, Wazuh, Splunk, Docker</p></div></dialog>
+  <dialog id="p-supabase-lite-conformance-kit" class="sheet" aria-labelledby="p-supabase-lite-conformance-kit-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-supabase-lite-conformance-kit-t">Supabase Lite Conformance Kit</h2><p class="when">Open source, Oct–Dec 2026</p><p class="acts"><a class="btn" href="https://kashaff-codes.github.io/supalite-conformance/" target="_blank" rel="noopener">Live report</a> <a class="btn" href="https://github.com/kashaff-codes/supalite-conformance" target="_blank" rel="noopener">Repo</a> <a class="btn" href="https://github.com/kashaff-codes/supalite-conformance/blob/main/docs/lite-findings.md" target="_blank" rel="noopener">Findings</a> <a class="btn" href="https://github.com/olirice/supabase-lite/pull/1" target="_blank" rel="noopener">Prototype PR</a></p>
+    <img class="lead" src="img/conformance.jpg" alt="The Supabase Lite conformance report for @supabase/lite 0.11.0. It opens with one call, sb.from('people').select('id').gt('id', 'abc'): Supabase answers 400 with error 22P02, Lite answers 200 with no rows. Below, what the run found: 67 of 83 calls match on SQLite, 8 return wrong data with no error; after lite upgrade no user can sign in and the first inserts fail" width="1600" height="1000" loading="lazy"><p class="result">Found that after <code>lite upgrade</code> to Supabase, no user can sign in and the first inserts fail, in Supabase's official Lite (@supabase/lite 0.11.0). Also 7 causes of silently wrong data and 2 CLI bugs, each with a repro. Before that, sent the prototype a pull request that fixes two bugs: passing cases 33 to 36.</p><p><b>Problem:</b> Supabase Lite runs Supabase apps on SQLite, so it only works if they behave the same as on Supabase (Postgres). Its own suite checks each request against an expected answer; it doesn't see what real app data, like mixed time zones, accented names or bad input, does differently.</p><p><b>What I built:</b> A kit that sends the same 83 supabase-js calls to real Supabase and to Lite, diffs the answers and ranks every difference, silent wrong data first. Each cause is traced to the PostgREST (Haskell) or GoTrue (Go) source that defines the correct behaviour, and to Lite's own docs. It also tests the upgrade path end to end: a Lite project is moved to Supabase with <code>lite upgrade</code>, then every row, sign-in, RLS rule and all 83 calls are checked again. The same calls also run on Lite's PGlite and Postgres backends.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Black-box only: the kit talks HTTP through supabase-js, so any Supabase-compatible server can be tested by changing a URL.</li> <li>One migration and one seed file for both sides: Lite loads the same Postgres migration as Supabase, and CI fails if the generated files are stale.</li> <li>When Supabase shipped its official Lite, I switched the target to it and kept the prototype run reproducible.</li> <li>No LLMs and no randomness in verdicts. Every version is pinned, so anyone can reproduce a run.</li> <li>Severity ranks silent wrong data first and declared gaps last, because the silent ones are what hurt users.</li> <li>Failures are grouped by root cause, so the report shows how many distinct problems exist, not just how many cases failed.</li> <li>Each upgrade cause is confirmed, not guessed: the kit repairs it on the upgraded project and runs all 83 calls again (71 to 83 passing).</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>No compatibility percentage. A single number would hide which differences matter.</li> <li>Error messages are never compared, only codes. Messages change between versions; codes are the contract.</li> <li>Differences don't fail the build, because they're the output. A <code>--fail-on S1</code> flag lets a project gate on them.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Cover the rest of the upgrade path: today only <code>--target local</code> is tested, not the hosted target or moving signed-in sessions (<code>--migrate-sessions</code>).</li> </ul></div></div><p class="when">Built with TypeScript, PostgreSQL, SQLite, Go, Haskell (source), GitHub Actions</p></div></dialog>
+  <dialog id="p-supabase-ai-eval" class="sheet" aria-labelledby="p-supabase-ai-eval-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-supabase-ai-eval-t">supabase-ai-eval</h2><p class="when">Agent benchmark + RAG agent, 2026</p><p class="acts"><a class="btn" href="https://supabase-ai-eval.vercel.app" target="_blank" rel="noopener">Live results</a> <a class="btn" href="https://github.com/kashaff-codes/supabase-ai-eval" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/ai-eval.jpg" alt="The supabase-ai-eval site: how often Claude answers Supabase questions fully right with no tools, with docs search and with skills" width="1600" height="1000" loading="lazy"><p class="result">Measured what Supabase's docs search adds to Claude: Haiku 5.5 went from 75% to 94% fully right. Sonnet 5.6 gained 2 points, which could be chance.</p><p><b>Problem:</b> Tools for AI agents often ship on a hunch. I wanted to know whether docs search and skills really beat no tools at all, by how much, and at what cost.</p><p><b>What I built:</b> A benchmark of 52 questions, up to four setups, three Claude models and five runs each: 2,080 graded answers with cost and spread. Checks on GitHub fail if quality drops. It sits beside a RAG agent with a live dashboard, and a docs search served as an MCP server on Supabase Edge Functions.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>In the RAG agent, replaced an ivfflat index with HNSW. It had looked like a weak model: one wrong result at 0.18 similarity became five, led by the right one at 0.69.</li> <li>The judge never sees which setup wrote an answer. It marks single facts, and code decides pass or fail.</li> <li>Ranges are resampled by question, not by answer, because five runs of one question aren't five separate questions.</li> <li>The public MCP server holds no paid key and reads through row-level security, so there's nothing on it to run up a bill with.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>It grades written answers. It doesn't test whether an agent can fix a real database.</li> <li>Five grading rules rejected correct advice. I fixed them for every setup, graded those answers again, and kept the earlier scores in the README.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Give agents real tasks on a live database. That's also the fairer test of skills, which made no clear difference on written questions.</li> </ul></div></div><p class="when">Built with TypeScript, Python, MCP, pgvector, Edge Functions</p></div></dialog>
+  <dialog id="p-pehchaan" class="sheet" aria-labelledby="p-pehchaan-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-pehchaan-t">Pehchaan (پہچان)</h2><p class="when">AI security, Dec 2026</p><p class="acts"><a class="btn" href="https://github.com/kashaff-codes/Pehchaan-component-one-" target="_blank" rel="noopener">Voice repo</a> <a class="btn" href="https://github.com/occurisai/Pehchaan" target="_blank" rel="noopener">Face repo</a></p>
+    <img class="lead" src="img/pehchaan.jpg" alt="Pehchaan's voice check: an AI-made clip scores 1.00, marked as signs consistent with AI generation, with a note that this is a screening result and not proof" width="1600" height="1000" loading="lazy"><p class="result">Flags 83% of files from an AI voice engine it never trained on, up from 8% one version earlier. Works on English and Urdu speech.</p><p><b>Problem:</b> A cloned voice can call a bank or a parent and ask for money. Most detectors are trained on older fakes, mostly in English, and miss the voices people can make today.</p><p><b>What I built:</b> A voice check that scores a recording, marks the suspicious seconds and returns one of three answers: signs of AI, inconclusive, or no signs found. It runs as a web page, an API and an MCP tool. A separate face module, built with Rizwan Saleem and Muntaha Jabbar, checks photos.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Two voice engines, Google TTS and Kokoro, were kept out of training completely, so the test shows how it handles voices it has never met.</li> <li>I compared three models and shipped the one with the lowest error on development data, before looking at the test set.</li> <li>Phone-quality audio gets its own calibration, because calls lose the detail a detector relies on.</li> <li>Every answer says it is a screening result, not proof. A high score means verify the caller another way.</li> <li>Audio is processed in memory and never saved. Only the file's hash, score and time come back.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>It wrongly flags 4% of real English recordings and 16% of real Urdu ones, so a person has to check before anyone acts.</li> <li>Learning modern voices cost a little on the older benchmark: equal error rate went from 4.3% to 4.8%.</li> <li>Commercial cloning services such as ElevenLabs are untested.</li> <li>The face module is an early version: 75.7% accuracy on 1,480 test photos, using a small network we designed ourselves.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Collect more real Urdu speech first. That is where most of the false alarms come from.</li> </ul></div></div><p class="when">Built with Python, PyTorch, XLS-R (wav2vec 2.0), AASIST, FastAPI, MCP, Docker</p></div></dialog>
+  <dialog id="p-om-toolload" class="sheet" aria-labelledby="p-om-toolload-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-om-toolload-t">om-toolload</h2><p class="when">Agent memory benchmark, Oct–Dec 2026</p><p class="acts"><a class="btn" href="https://youtu.be/xpHd0-6P4N8" target="_blank" rel="noopener">Demo video</a> <a class="btn" href="https://github.com/kashaff-codes/om-toolload" target="_blank" rel="noopener">Repo</a> <a class="btn" href="https://www.npmjs.com/package/mastra-pinned-values" target="_blank" rel="noopener">npm package</a> <a class="btn" href="https://github.com/mastra-ai/mastra/issues/28890" target="_blank" rel="noopener">Mastra issue</a></p>
+    <img class="lead" src="img/om-toolload.jpg" alt="First study, on synthetic threads. Chart of accuracy against input tokens: Observational Memory scores 45% at about 2,200 tokens, OM with pinned values 76% at about 2,300, full context 61% at about 7,900, each with 95% confidence intervals" width="1600" height="1000" loading="lazy"><p class="result">On recorded support conversations, Mastra's Observational Memory answered 16 of 38 questions at its default settings. With my add-on it answered 32 (exploratory run). In the first study, on synthetic threads: 17 to 29 of 38 (p = 0.008).</p><p><b>Problem:</b> Mastra reports 94.87% for Observational Memory on LongMemEval, a benchmark with no tool outputs. Support agents live on order IDs, tracking numbers and amounts from tool calls, and nobody had measured whether OM keeps them.</p><p><b>What I built:</b> Three pre-registered studies of 40 known-answer cases each, an audit of the scorers themselves, and the fix as an npm package. Another developer has since run the benchmark and posted their own results.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Committed the <a href="https://github.com/kashaff-codes/om-toolload/blob/main/PREREGISTRATION.md" target="_blank" rel="noopener">pre-registration</a> before any main-run result existed, including the cut lines and which scorer would be primary.</li> <li>Audited the LLM judge on 40 planted answers first. It passed 0 of 10 near-misses, so by the pre-registered rule it became the primary scorer.</li> <li>Every setup reads byte-identical seeded threads, so differences in answers come from memory alone.</li> <li>Each wrong answer is traced: was the value dropped by the Observer, or kept and missed by the agent? Those need different fixes.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>The recorded-conversation study is one run on one small model, and I added the 32 of 38 setup after seeing the main results. That's why it's marked exploratory.</li> <li>My own long synthetic threads didn't show the loss at default settings. Only the recorded conversations did, so synthetic tests alone would have missed it.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Test coding and research sessions, not only customer support, and repeat the recorded-conversation study on more models.</li> </ul></div></div><p class="when">Built with TypeScript, Mastra, Ollama, McNemar, bootstrap CIs</p></div></dialog>
+  <dialog id="p-cerebro" class="sheet" aria-labelledby="p-cerebro-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-cerebro-t">CEREBRO</h2><p class="when">Final year project, 2026</p><p class="acts"><a class="btn" href="https://cerebro-sandy-beta.vercel.app" target="_blank" rel="noopener">Live app</a> <a class="btn" href="https://cerebro-production-5970b02e.up.railway.app/docs" target="_blank" rel="noopener">API docs</a> <a class="btn" href="https://github.com/kashaff-codes/CEREBRO" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/cerebro.jpg" alt="CEREBRO sign-in page beside an example: the claim Drinking bleach cures COVID-19, refuted, with its source" width="1600" height="1000" loading="lazy"><p class="result">Got 35 of 36 test claims right, and marked all 3 made-up ones "unverified" instead of inventing an answer.</p><p><b>Problem:</b> Asking a chatbot whether something is true gets you a confident score with nothing behind it.</p><p><b>What I built:</b> One place to check an email for phishing, a news claim for truth, or network logs for attacks. Every verdict shows what it measured and links to sources you can open.</p><p>In the live app, press Try the demo.</p>
+    <div class="case"><div><h4>Decisions</h4><ul> <li>Every score is built from named parts you can trace. Claude researches and cites the evidence, and code turns it into the verdict.</li> <li>Email checks use about 35 fixed signals, such as sender authentication and lookalike domains, so the same email always gets the same answer.</li> <li>Known-bad addresses come from live threat feeds, not from a model's guess.</li> <li>Row-level security in the database keeps each user's data separate.</li> <li>The API runs on Railway and the app on Vercel. If the database goes down, the checks still work.</li> </ul></div> <div><h4>Trade-offs</h4><ul> <li>The network model catches 99.7% of attacks when it has seen that type before, and 30.9% on days with types it hasn't. I publish both numbers.</li> <li>The 36 claims are my own test set, so it's a small check, not a benchmark.</li> <li>A researched news check costs about $0.10 and takes about 11 seconds.</li> </ul></div> <div><h4>What I'd do differently</h4><ul> <li>Test on unseen attack types from the first day. The easy split made the model look finished when it wasn't.</li> </ul></div></div><p class="when">Built with React, TypeScript, FastAPI, PostgreSQL + pgvector, scikit-learn, Claude, Railway, Vercel</p></div></dialog>
+  <dialog id="p-bank-voice-agent" class="sheet" aria-labelledby="p-bank-voice-agent-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-bank-voice-agent-t">Bank voice agent</h2><p class="acts"><a class="btn" href="mailto:kash.fatima7@gmail.com?subject=Bank%20voice%20agent%20demo">Ask for a demo</a></p>
+    <img class="lead" src="img/bank-agent.jpg" alt="The bank agent's supervisor page during a made-up call: the caller says in Roman Urdu that their card was stolen, and the agent asks to confirm before blocking it" width="1600" height="1000" loading="lazy"><p>A phone agent for bank customers in English, Urdu and Roman Urdu, built with the Occuris team. It understood 110 of 114 typed requests it had never seen, takes the PIN by keypad only, and confirms before blocking a card.</p><p>A supervisor can take over a live call. All bank data is made up.</p></div></dialog>
+  <dialog id="p-supabase-supavisor-1051" class="sheet" aria-labelledby="p-supabase-supavisor-1051-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-supabase-supavisor-1051-t">supabase/supavisor #1051</h2><p class="acts"><a class="btn" href="https://github.com/supabase/supavisor/issues/1051" target="_blank" rel="noopener">Issue</a> <a class="btn" href="https://github.com/brianmgray/supabase-pool-bug-repro/pull/1" target="_blank" rel="noopener">My repro PR</a></p>
+    <img class="lead" src="img/supavisor.jpg" alt="GitHub issue supabase/supavisor #1051: a serializable transaction can silently discard all its writes" width="1600" height="1000" loading="lazy"><p><strong>Narrowed a silent lost-write bug to prepared statements:</strong> 10 of 16 runs failed with them on, 0 of 16 off. The cause turned out to be the postgres.js client, fixed in version 4.</p></div></dialog>
+  <dialog id="p-occuralog" class="sheet" aria-labelledby="p-occuralog-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-occuralog-t">Occuralog</h2><p class="acts"><a class="btn" href="https://occurisai.github.io/occuralog/" target="_blank" rel="noopener">Live demo</a> <a class="btn" href="https://github.com/occurisai/occuralog" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/occuralog.jpg" alt="Occuralog landing page: Where is my order?" width="1600" height="1000" loading="lazy"><p><strong>Builds an order's timeline from a WhatsApp export</strong> in Urdu, Roman Urdu and English, and flags delays that were never followed by a dispatch.</p></div></dialog>
+  <dialog id="p-apollo-m" class="sheet" aria-labelledby="p-apollo-m-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button>
+    <h2 id="p-apollo-m-t">APOLLO-M</h2><p class="acts"><a class="btn" href="https://apollo-m.vercel.app" target="_blank" rel="noopener">Live</a> <a class="btn" href="https://github.com/kashaff-codes/apollo-m" target="_blank" rel="noopener">Repo</a></p>
+    <img class="lead" src="img/apollo.jpg" alt="APOLLO-M: a table of 24 communities ranked by instability" width="1600" height="1000" loading="lazy"><p><strong>Tracks toxicity in online communities</strong>, with a 4 ms warm first byte and row-level security as the auth boundary. My own audit found its toxicity levels repeat between datasets and its instability score doesn't. Its companion, CEREBRO, checks the individual claims, emails and network traffic.</p></div></dialog>
+  <dialog id="writing" class="sheet" aria-labelledby="writing-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button><h2 id="writing-t">Writing</h2><div class="posts"><article><h3>A Known-Answer Audit for Deployed Measurement Systems</h3><p class="when">Preprint, Sole author, 2026</p><p>I planted known answers in my own deployed pipeline and found two components silently returning fallback values for about 70% of observations. I withdrew the headline claim when the confidence intervals didn't support it. Since then I've corrected one more finding: most of the gap I blamed on the forecaster came from comparing unequal time windows.</p><p class="acts"><a class="btn" href="https://doi.org/10.5281/zenodo.22395202" target="_blank" rel="noopener">Read the preprint</a></p></article>
+      <article><h3>A Twelve-Check Audit for Deployed Machine-Learning Measurement Systems</h3><p class="when">Paper, In preparation</p><p>Protocol and three case studies. It extends my known-answer audit from one system to three. Written with Rizwan Saleem and our supervisors at Bahria University.</p></article>
+      <article><h3>Build logs</h3><p class="when">Substack</p><p>Why I'm building a language before I know what it looks like: the case for building Occuralog as a library first, in the open.</p><p class="acts"><a class="btn" href="https://kashaf00.substack.com/p/why-im-building-a-language-before" target="_blank" rel="noopener">Read the post</a> <a class="btn" href="https://kashaf00.substack.com" target="_blank" rel="noopener">Substack</a></p></article>
+      <article><h3>Bahria University Karachi</h3><p class="when">Education</p><p>BS Computer Science (AI/ML specialization). Graduating January 2027.</p></article></div></div></dialog>
+  <dialog id="skills" class="sheet" aria-labelledby="skills-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button><h2 id="skills-t">Skills</h2><div class="stack"><p><b>Evals:</b> known-answer and differential testing, held-out and unseen-source testing, LLM-as-judge, regression checks in CI, calibration, bootstrap and binomial confidence intervals.</p><p><b>Agents &amp; LLMs:</b> LangGraph, MCP servers, RAG, pgvector, human-in-the-loop approval, voice agents, LoRA fine-tuning, Claude, Grok, OpenAI, Gemini, Ollama, PyTorch, TensorFlow.</p><p><b>Engineering:</b> Python, TypeScript, FastAPI, Django, React, PostgreSQL, Supabase RLS, Docker, Rust, Spark, Snowflake, AWS, Railway, Prometheus, Grafana, Playwright, GitHub Actions; Go and Haskell (source reading).</p><p><b>Security:</b> Wazuh, SIEM query safety, prompt-injection defence, deepfake voice detection, phishing analysis, power side-channel attacks.</p><p><b>Languages:</b> English, Urdu, Punjabi, Sindhi, and basic Spanish.</p></div></div></dialog>
+  <dialog id="milestones" class="sheet" aria-labelledby="milestones-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button><h2 id="milestones-t">Milestones</h2><ul class="badges"><li><b>Published</b> Sole-author preprint, 2026</li><li><b>Upstream pull request</b> supabase-lite PR #1, open, 13 new tests</li><li><b>Solo hackathon build</b> Occuris Echo, Sep 2026</li><li><b>On stage</b> Pitched at ITCN Asia, Karachi, Sep 2026</li><li><b>Youth speaker</b> Government of Sindh dialogue, 500+ attendees</li><li><b>Client demo</b> Occuris Hunt, Karachi, Nov 2026</li><li><b>npm package</b> mastra-pinned-values</li><li><b>Volunteer</b> +92Disrupt by Katalyst Labs, Dec 2026</li></ul></div></dialog>
+  <dialog id="certs" class="sheet" aria-labelledby="certs-t"><div class="sheet-in"><button type="button" class="btn shut" data-close>Close</button><h2 id="certs-t">Certifications</h2><p>IBM: Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI, Agentic AI with LangChain and LangGraph, Generative AI Language Modeling with Transformers, Advanced RAG with Vector Databases and Retrievers, Fundamentals of Building AI Agents (Nov–Dec 2025)</p><p>Duke: Open Source LLMOps Solutions, GenAI and LLMs on AWS, Advanced Data Engineering (Nov 2025)</p><p>University of Michigan: Generative AI: Impact on Business and Society (Aug 2025), SOAS: Understanding Research Methods (Jul 2025), Forage: Tata GenAI Data Analytics, AWS Solutions Architecture (Jan 2026)</p></div></dialog>
+<div class="guide" id="guide" hidden><button type="button" class="bot"><i></i><canvas aria-hidden="true"></canvas></button><div class="say"><p></p><button type="button" class="go"></button><button type="button" class="bye" aria-label="Hide the guide"></button></div></div>
+<script type="module" src="main.js"></script>
+</body></html>
